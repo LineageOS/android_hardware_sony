@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="display_setting_header">進階顯示設定</string>
+    <string name="display_setting_summary">調整各種顯示設定</string>
+    <string name="cm_display_header">導演模式設定</string>
+    <string name="cm_switch_title">導演模式</string>
+    <string name="cm_switch_description">啟用 BT.2020 色域及 10-bit 色彩</string>
+    <string name="cm_dialog_title">導演模式</string>
+    <string name="cm_checkbox_show_once">不再顯示此訊息</string>
+</resources>
